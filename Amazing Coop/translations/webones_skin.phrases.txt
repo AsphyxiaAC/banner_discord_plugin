@@ -1,0 +1,52 @@
+/*
+	Following named colors are supported:
+	 - {default}	(use instead of \x01)
+	 - {cyan}	(use instead of \x03)
+	 - {blue}	(use instead of \x04)
+	 - {olive}	(use instead of \x05)
+*/
+
+"Phrases"
+{
+	"In-game only"
+	{
+		"en"		"{olive}☑ {default}Menu is in-game only."
+		"es"		"{olive}☑ {default}El menú solo funciona dentro del {blue}juego"
+		"pt"		"{olive}☑ {default}O menu funciona apenas dentro do jogo."
+	}
+	"Admin only"
+	{
+		"en"		"{olive}☑ {default}Este comando es solo para {blue}VIP"
+		"es"		"{olive}☑ {default}Este comando es solo para {blue}VIP"
+		"pt"		"{olive}☑ {default}A alteração de modelo é apenas para administradores."
+	}
+	"Alive only"
+	{
+		"en"		"{olive}☑ {default}Pick a Model to be Applied NextSpawn"
+		"es"		"{olive}☑ {default}Elige un modelo para aplicarlo al reaparecer"
+		"pt"		"{olive}☑ {default}Escolha um modelo para aplicar quando reviver"
+	}
+	"Default_Models"
+	{
+		"en"		"{olive}☑ {default}Models will be default"
+		"es"		"{olive}☑ {default}Los modelos serán por defecto"
+		"pt"		"{olive}☑ {default}Alterado para o modelo padrão"
+	}
+
+	"Disabled_Models"
+	{
+		"en"		"{olive}☑ {default}Server Has Disabled Models for {blue}you"
+		"es"		"{olive}☑ {default}El servidor ha deshabilitado los modelos de {blue}you"
+		"pt"		"{olive}☑ {default}O servidor desabilitou a alteração de modelo para {blue}you"
+	}
+	"Model_Is"
+	{
+		"en"		"{olive}☑ {default}Model is {blue}%s"
+		"es"		"{olive}☑ {default}Tu Modelo Es {blue}%s"
+	}
+	"Change_Model_Help_Chat"
+	{
+		"en"		"{olive}☑ {default}To Change Model use chat Command {blue}!skin"
+		"es"		"{olive}☑ {default}Para cambiar el modelo use el Comando en el chat {blue}!skin"
+	}
+}
